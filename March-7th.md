@@ -1,0 +1,2 @@
+* Ray wrote several benchmarks in Scala/Java and sent these to Hugo to run.
+* Met with Prof Monroe to discuss visualization tactics. She suggested using Treemap to easily display planar data without writing a ton of code. 
